@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome Stash Plugins</title>
+<meta name="description" content="Search, filter and sort plugins and apps for Stash.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%230a66b5'/%3E%3Cpath d='M4 5h8M4 8h8M4 11h5' stroke='white' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f6f7f8; --surface: #fff; --text: #1b2228; --muted: #56626b;
+  --line: #dce1e5; --control: #87939c; --accent: #0a5fa8; --accent-soft: #e4eff9;
+  --app: #f1ebfb; --app-edge: #8a63d2;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #13191e; --surface: #1a2228; --text: #e3e8ec; --muted: #9ba8b2;
+    --line: #2b363f; --control: #61707b; --accent: #7bbcf5; --accent-soft: #1d3346;
+    --app: #2a2440; --app-edge: #a98be8;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, "Segoe UI", Roboto, sans-serif; }
+main, header, footer { max-width: 1360px; margin: 0 auto; padding: 0 24px; }
+header { padding-top: 32px; }
+h1 { margin: 0 0 8px; font-size: 1.75rem; line-height: 1.2; text-wrap: balance; }
+p { margin: 0 0 8px; max-width: 90ch; }
+a { color: var(--accent); text-underline-offset: 2px; }
+.muted { color: var(--muted); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin: 24px 0 12px; }
+.controls label { display: grid; gap: 4px; font-size: .875rem; color: var(--muted); }
+.controls .search { flex: 1 1 260px; }
+.controls .sort { display: none; }
+input, select, button { font: inherit; color: var(--text); }
+input, select { height: 40px; width: 100%; padding: 0 10px; background: var(--surface); border: 1px solid var(--control); border-radius: 6px; }
+select { max-width: 260px; }
+button { cursor: pointer; }
+.status { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; min-height: 28px; margin-bottom: 8px; }
+.status p { margin: 0; }
+.link { padding: 0; background: none; border: 0; color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.note { margin: 0 0 12px; padding: 10px 14px; max-width: none; background: var(--accent-soft); border-radius: 6px; }
+
+table { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--surface); border: 1px solid var(--line); font-size: .9375rem; }
+th { position: sticky; top: 0; z-index: 1; padding: 0; text-align: left; background: var(--surface); box-shadow: inset 0 -1px var(--control); white-space: nowrap; }
+th button { width: 100%; padding: 10px 12px; background: none; border: 0; font-weight: 600; text-align: inherit; }
+th button:hover { background: var(--accent-soft); }
+th button::after { content: "↕"; margin-left: 6px; color: var(--muted); font-weight: 400; }
+th[aria-sort=ascending] button::after { content: "↑"; color: var(--accent); }
+th[aria-sort=descending] button::after { content: "↓"; color: var(--accent); }
+th.plain { padding: 10px 12px; }
+td { padding: 10px 12px; vertical-align: top; }
+tr + tr td { border-top: 1px solid var(--line); }
+tr.app { background: var(--app); }
+tr.app td:first-child { box-shadow: inset 3px 0 var(--app-edge); }
+.key { display: flex; gap: 8px; align-items: center; font-size: .875rem; color: var(--muted); }
+.key::before { content: ""; width: 16px; height: 16px; background: var(--app); border-left: 3px solid var(--app-edge); }
+td.name { min-width: 150px; font-weight: 600; }
+td.name small { display: block; font-weight: 400; color: var(--muted); }
+td.repo { min-width: 200px; overflow-wrap: break-word; }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.date { white-space: nowrap; }
+.copy { padding: 4px 10px; white-space: nowrap; background: none; border: 1px solid var(--control); border-radius: 6px; font-size: .875rem; }
+.copy:hover { background: var(--accent-soft); }
+.empty { padding: 48px 24px; text-align: center; background: var(--surface); border: 1px solid var(--line); }
+.empty p { margin: 0 auto 8px; }
+footer { padding-top: 24px; padding-bottom: 48px; font-size: .875rem; }
+[hidden] { display: none !important; }
+
+@media (max-width: 900px) {
+  main, header, footer { padding-left: 16px; padding-right: 16px; }
+  .controls label { flex: 1 1 calc(50% - 6px); min-width: 0; }
+  .controls .search { flex-basis: 100%; }
+  .controls .sort { display: grid; }
+  select { max-width: none; }
+  table, tbody, tr, td { display: block; }
+  table { background: none; border: 0; }
+  thead { display: none; }
+  tr { margin-bottom: 12px; padding: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+  td, tr + tr td { padding: 0; border: 0; }
+  tr.app { background: var(--app); border-left: 3px solid var(--app-edge); }
+  tr.app td:first-child { box-shadow: none; }
+  td.about { margin: 4px 0 8px; }
+  td.repo { min-width: 0; }
+  td.repo a { min-width: 0; overflow-wrap: anywhere; }
+  td[data-label] { display: flex; gap: 8px; text-align: left; font-size: .875rem; }
+  td[data-label]::before { content: attr(data-label); flex: 0 0 84px; color: var(--muted); }
+  td.get { margin-top: 10px; }
+  .copy { padding: 8px 14px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Awesome Stash Plugins</h1>
+  <p>Plugins and apps for <a href="https://stashapp.cc">Stash</a>, the self-hosted organizer for adult media. Linked pages contain adult content.</p>
+  <p>To install a plugin, copy its source URL and add it in Stash under <strong>Settings &gt; Plugins &gt; Available Plugins &gt; Add Source</strong>. Stash already includes the source for stashapp/CommunityScripts.</p>
+  <p><a href="https://github.com/dirtyground3/awesome-stash-plugins">See the listing rules on GitHub</a></p>
+</header>
+<main>
+  <noscript><p class="note">Searching and sorting need JavaScript. You can read the <a href="https://github.com/dirtyground3/awesome-stash-plugins">full list on GitHub</a> without it.</p></noscript>
+  <form class="controls" id="controls" role="search">
+    <label class="search">Search <input type="search" id="q" placeholder="Name, description or repository" autocomplete="off"></label>
+    <label>Category <select id="category"><option value="">All categories</option></select></label>
+    <label>Repository <select id="repo"><option value="">All repositories</option></select></label>
+    <label>Type <select id="type"><option value="">Plugins and apps</option><option value="plugin">Plugins only</option><option value="app">Apps and userscripts only</option></select></label>
+    <label class="sort">Sort by <select id="sort">
+      <option value="updated-desc">Newest update</option><option value="updated-asc">Oldest update</option>
+      <option value="stars-desc">Most stars</option><option value="stars-asc">Fewest stars</option>
+      <option value="name-asc">Name, A to Z</option><option value="name-desc">Name, Z to A</option>
+      <option value="category-asc">Category, A to Z</option><option value="category-desc">Category, Z to A</option>
+      <option value="repo-asc">Repository, A to Z</option><option value="repo-desc">Repository, Z to A</option>
+    </select></label>
+  </form>
+  <div class="status">
+    <p id="count" aria-live="polite"></p>
+    <button type="button" class="link" id="clear" hidden>Clear filters</button>
+    <p class="key" id="key">App or userscript, installed outside Stash</p>
+  </div>
+  <p class="note" id="note" hidden></p>
+  <table id="table">
+    <thead><tr>
+      <th scope="col" data-key="name"><button type="button">Name</button></th>
+      <th scope="col" class="plain">What it does</th>
+      <th scope="col" data-key="category"><button type="button">Category</button></th>
+      <th scope="col" data-key="repo"><button type="button">Repository</button></th>
+      <th scope="col" data-key="stars" class="num"><button type="button">Stars</button></th>
+      <th scope="col" data-key="updated"><button type="button">Updated</button></th>
+      <th scope="col" class="plain">Get it</th>
+    </tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <div class="empty" id="empty" hidden><p>Nothing matches these filters.</p><button type="button" class="link" id="clear-empty">Clear filters</button></div>
+</main>
+<footer class="muted">
+  <p>Stars count for a whole repository, so plugins that share one show the same number. A dash means there's no public number or date.</p>
+  <p>† Made by the maintainer of this list.</p>
+  <p>/*DATE*/ This list isn't affiliated with the Stash project.</p>
+</footer>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+const { sections, plugins } = JSON.parse(document.getElementById("data").textContent);
+const $ = (id) => document.getElementById(id);
+const controls = ["q", "category", "repo", "type"].map($);
+const sectionById = Object.fromEntries(sections.map((s) => [s.id, s]));
+const collator = new Intl.Collator("en", { sensitivity: "base", numeric: true });
+const DEFAULT_SORT = "updated-desc";
+const FIRST_DIRECTION = { stars: "desc", updated: "desc" };
+let sort = DEFAULT_SORT;
+
+function el(tag, props = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+}
+const link = (href, text) => el("a", { href }, text);
+
+function month(date) {
+  const [y, m] = date.split("-");
+  const text = new Date(+y, +m - 1).toLocaleDateString("en-US", { month: "short", year: "numeric" });
+  return el("time", { dateTime: date, title: date }, text);
+}
+
+function copyButton(plugin) {
+  const button = el("button", { type: "button", className: "copy", title: plugin.source }, "Copy source URL");
+  button.setAttribute("aria-label", `Copy source URL for ${plugin.name}`);
+  button.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(plugin.source);
+      button.textContent = "Copied";
+      setTimeout(() => { button.textContent = "Copy source URL"; }, 2000);
+    } catch {
+      window.prompt("Copy this source URL:", plugin.source);
+    }
+  });
+  return button;
+}
+
+function cell(className, label, ...children) {
+  const td = el("td", { className }, ...children);
+  if (label) td.dataset.label = label;
+  return td;
+}
+
+for (const p of plugins) {
+  p.category = sectionById[p.section].title;
+  p.type = p.source ? "plugin" : "app";
+  p.text = [p.name, p.description, p.category, p.repo].join(" ").toLowerCase();
+  const name = cell("name", "", link(p.forum, p.name), p.mine ? " †" : "");
+  if (p.type === "app") name.append(el("small", {}, p.section === "userscripts" ? "Userscript" : "App"));
+  p.row = el("tr", { className: p.type },
+    name,
+    cell("about", "", p.description),
+    cell("category", "Category", p.category),
+    cell("repo", "Repository", p.repo ? link(p.repoUrl, p.repo) : "–"),
+    cell("num", "Stars", p.stars == null ? "–" : String(p.stars)),
+    cell("date", "Updated", p.updated ? month(p.updated) : "–"),
+    cell("get", "", p.source ? copyButton(p) : link(p.code || p.forum, "Project page")),
+  );
+}
+
+for (const group of new Set(sections.map((s) => s.group))) {
+  const options = sections.filter((s) => s.group === group).map((s) =>
+    el("option", { value: s.id }, `${s.title} (${plugins.filter((p) => p.section === s.id).length})`));
+  $("category").append(el("optgroup", { label: group }, ...options));
+}
+const repoCounts = new Map();
+for (const p of plugins) if (p.repo) repoCounts.set(p.repo, (repoCounts.get(p.repo) || 0) + 1);
+for (const [repo, count] of [...repoCounts].sort((a, b) => b[1] - a[1] || collator.compare(a[0], b[0])))
+  $("repo").append(el("option", { value: repo }, `${repo} (${count})`));
+
+function compare(a, b) {
+  const [key, direction] = sort.split("-");
+  const x = a[key], y = b[key];
+  // Entries without a value go last in both directions.
+  if ((x == null) !== (y == null)) return x == null ? 1 : -1;
+  const result = x == null ? 0 : typeof x === "number" ? x - y : collator.compare(x, y);
+  return (direction === "desc" ? -result : result) || collator.compare(a.name, b.name);
+}
+
+function update() {
+  const [q, category, repo, type] = controls.map((c) => c.value.trim());
+  const words = q.toLowerCase().split(/\s+/).filter(Boolean);
+  const shown = plugins.filter((p) =>
+    (!category || p.section === category) && (!repo || p.repo === repo) && (!type || p.type === type) &&
+    words.every((w) => p.text.includes(w))).sort(compare);
+  $("rows").replaceChildren(...shown.map((p) => p.row));
+
+  const filtered = Boolean(q || category || repo || type);
+  $("count").textContent = filtered ? `${shown.length} of ${plugins.length} entries` : `${plugins.length} entries`;
+  $("clear").hidden = !filtered || !shown.length;
+  $("table").hidden = !shown.length;
+  $("empty").hidden = Boolean(shown.length);
+  $("key").hidden = !shown.some((p) => p.type === "app");
+  $("note").textContent = sectionById[category]?.note || "";
+  $("note").hidden = !$("note").textContent;
+
+  const [key, direction] = sort.split("-");
+  for (const th of document.querySelectorAll("th[data-key]")) {
+    if (th.dataset.key === key) th.setAttribute("aria-sort", direction === "asc" ? "ascending" : "descending");
+    else th.removeAttribute("aria-sort");
+  }
+  $("sort").value = sort;
+
+  const params = new URLSearchParams(Object.entries({ q, category, repo, type, sort: sort === DEFAULT_SORT ? "" : sort }).filter(([, v]) => v));
+  history.replaceState(null, "", params.size ? `?${params}` : location.pathname);
+}
+
+function clear() {
+  for (const control of controls) control.value = "";
+  update();
+  $("q").focus();
+}
+
+const saved = new URLSearchParams(location.search);
+for (const control of controls) {
+  control.value = saved.get(control.id) || "";
+  if (control.selectedIndex === -1) control.value = "";
+}
+if ([...$("sort").options].some((o) => o.value === saved.get("sort"))) sort = saved.get("sort");
+
+$("controls").addEventListener("input", (event) => {
+  if (event.target.id === "sort") sort = event.target.value;
+  update();
+});
+$("controls").addEventListener("submit", (event) => event.preventDefault());
+$("clear").addEventListener("click", clear);
+$("clear-empty").addEventListener("click", clear);
+for (const th of document.querySelectorAll("th[data-key]")) {
+  th.firstElementChild.addEventListener("click", () => {
+    const [key, direction] = sort.split("-");
+    const next = th.dataset.key === key ? (direction === "asc" ? "desc" : "asc") : FIRST_DIRECTION[th.dataset.key] || "asc";
+    sort = `${th.dataset.key}-${next}`;
+    update();
+  });
+}
+update();
+</script>
+</body>
+</html>

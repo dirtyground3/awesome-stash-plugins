@@ -1,0 +1,1735 @@
+# Every entry in the list lives in this file. Edit it, then run:
+#   python scripts/build.py --refresh
+#
+# forum        link to the plugin's forum topic
+# repo         link to its code; stars and dates are read from here if it's on GitHub,
+#              otherwise the date comes from the source
+# section      one of the section ids below
+# source       index URL to add under Settings > Plugins (leave out for standalone apps)
+# plugin_id    the plugin's id inside that index (leave out for standalone apps)
+
+[[section]]
+id = "redesigns"
+group = "Interface"
+title = "Full redesigns"
+note = "These replace or restyle the whole interface, so pick one."
+
+[[section]]
+id = "themes"
+group = "Interface"
+title = "Themes"
+note = "Themes change colors and layout but keep Stash's own pages. Use one at a time."
+
+[[section]]
+id = "cards"
+group = "Interface"
+title = "Cards and pages"
+
+[[section]]
+id = "navigation"
+group = "Interface"
+title = "Navigation and settings"
+
+[[section]]
+id = "feeds"
+group = "Watching"
+title = "Feeds"
+
+[[section]]
+id = "multiscreen"
+group = "Watching"
+title = "Several videos at once"
+
+[[section]]
+id = "player"
+group = "Watching"
+title = "Scene player"
+
+[[section]]
+id = "images"
+group = "Watching"
+title = "Images, galleries and manga"
+
+[[section]]
+id = "interactive"
+group = "Watching"
+title = "Interactive toys"
+
+[[section]]
+id = "subtitles"
+group = "Watching"
+title = "Subtitles and translation"
+
+[[section]]
+id = "recommend"
+group = "Finding something to watch"
+title = "Recommendations from your library"
+
+[[section]]
+id = "download"
+group = "Finding something to watch"
+title = "Downloading and importing"
+
+[[section]]
+id = "ranking"
+group = "Ratings and stats"
+title = "Ranking and rating"
+note = "Head-to-head plugins write to Stash's rating field, some only if you ask them to. Back up your ratings before you try one."
+
+[[section]]
+id = "stats"
+group = "Ratings and stats"
+title = "Statistics"
+
+[[section]]
+id = "games"
+group = "Ratings and stats"
+title = "Achievements and challenges"
+
+[[section]]
+id = "ai"
+group = "Metadata"
+title = "AI tagging and face recognition"
+note = "Check where each one runs. Some send images to a hosted service unless you set up your own server."
+
+[[section]]
+id = "tags"
+group = "Metadata"
+title = "Tags"
+
+[[section]]
+id = "performers"
+group = "Metadata"
+title = "Performers"
+
+[[section]]
+id = "scenes"
+group = "Metadata"
+title = "Scene details"
+
+[[section]]
+id = "markers"
+group = "Metadata"
+title = "Markers"
+
+[[section]]
+id = "groups"
+group = "Metadata"
+title = "Studios, groups and galleries"
+
+[[section]]
+id = "renaming"
+group = "Files and maintenance"
+title = "Renaming and moving"
+note = "These change files on disk. Use only one automatic renamer at a time, and test it on a few files first."
+
+[[section]]
+id = "duplicates"
+group = "Files and maintenance"
+title = "Duplicates and cleanup"
+note = "These can delete files. Check what they select before you confirm."
+
+[[section]]
+id = "automation"
+group = "Files and maintenance"
+title = "Scheduling and monitoring"
+
+[[section]]
+id = "create"
+group = "More plugins"
+title = "Making clips and compilations"
+
+[[section]]
+id = "servers"
+group = "More plugins"
+title = "Plex, Jellyfin and Emby"
+
+[[section]]
+id = "privacy"
+group = "More plugins"
+title = "Privacy"
+
+[[section]]
+id = "mobile"
+group = "Apps and userscripts"
+title = "Phone, tablet and TV apps"
+
+[[section]]
+id = "vr"
+group = "Apps and userscripts"
+title = "VR"
+
+[[section]]
+id = "web"
+group = "Apps and userscripts"
+title = "Web apps, servers and integrations"
+
+[[section]]
+id = "userscripts"
+group = "Apps and userscripts"
+title = "Userscripts"
+note = "These run in your browser and need a userscript manager such as Violentmonkey."
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-ui/17496"
+name = "Stash UI"
+section = "redesigns"
+description = "Replaces the whole web interface with a faster one: hover previews, a new player and bulk editing. Classic Stash stays one click away."
+repo = "https://github.com/anonym88312/stash-pmv-plugins/tree/main/plugins/stashui"
+source = "https://anonym88312.github.io/stash-pmv-plugins/index.yml"
+plugin_id = "stashui"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/modern-ui/20865"
+name = "Modern UI"
+section = "redesigns"
+description = "Gives the standard interface a cleaner, app-like look that works well on phones."
+repo = "https://github.com/OpenSourceLuffy/stash-plugins/tree/main/plugins/ModernUI"
+source = "https://opensourceluffy.github.io/stash-plugins/main/index.yml"
+plugin_id = "ModernUI"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/valkyr-ui/6453"
+name = "Valkyr UI"
+section = "redesigns"
+description = "Modular redesign with a detailed settings menu, so you can turn on only the parts you want."
+repo = "https://github.com/Valkyr-JS/stash-plugins/tree/main/plugins/valkyr-ui"
+source = "https://valkyr-js.github.io/stash-plugins/main/index.yml"
+plugin_id = "valkyr-ui"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/refract-theme/7183"
+name = "Refract Theme"
+section = "themes"
+description = "Liquid-glass look with frosted panels, a floating navbar and a configurable accent color."
+repo = "https://github.com/ordureconnoisseur/stash-refract"
+source = "https://ordureconnoisseur.github.io/plugins/main/index.yml"
+plugin_id = "refract"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/sticky/18938"
+name = "Sticky"
+section = "themes"
+description = "Dark streaming-app look with a phone-friendly layout, clearer tags and easier navigation."
+repo = "https://github.com/StickyStash/Sticky"
+source = "https://stickystash.github.io/Sticky/index.yml"
+plugin_id = "sticky"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/glassy-a-window-to-your-collection/118"
+name = "Glassy"
+section = "themes"
+description = "Theme with translucent, glass-like panels."
+repo = "https://github.com/Serechops/Serechops-Stash/tree/main/themes/Glassy/Glassy%20-%20A%20Window%20to%20Your%20Collection"
+source = "https://serechops.github.io/Serechops-Stash/index.yml"
+plugin_id = "Glassy - A Window to Your Collection"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/onyx/4122"
+name = "Onyx"
+section = "themes"
+description = "Material Design 3 dark theme with animated cards and a built-in theme switcher."
+repo = "https://github.com/Serechops/Serechops-Stash/tree/main/themes/ONYX"
+source = "https://serechops.github.io/Serechops-Stash/index.yml"
+plugin_id = "ONYX"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/dope-theme/4442"
+name = "Dope Theme"
+section = "themes"
+description = "Simple dark theme."
+repo = "https://github.com/dopeniko/stash-scripts/tree/main/plugins/themeDope"
+source = "https://dopeniko.github.io/stash-scripts/main/index.yml"
+plugin_id = "themeDope"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/senpai-theme/6037"
+name = "Senpai Theme"
+section = "themes"
+description = "Modular theme that restyles several popular plugins to match."
+repo = "https://github.com/Servbot91/Sakotos-Stash-Repo/tree/main/plugins/Senpai%20Stash%20Theme/plugins/SenpaiV1"
+source = "https://raw.githubusercontent.com/Servbot91/Sakotos-Stash-Repo/main/plugins/manifest.yml"
+plugin_id = "SenpaiTheme"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/flexoki-theme/18469"
+name = "Flexoki Theme"
+section = "themes"
+description = "Warm ink-and-paper dark theme based on the Flexoki palette."
+repo = "https://gitlab.com/allisless0/stash-plugins/-/tree/main/plugins/Flexoki"
+source = "https://allisless0.gitlab.io/stash-plugins/main/index.yml"
+plugin_id = "Flexoki"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/theme-juicy/18565"
+name = "Juicy"
+section = "themes"
+description = "Pink, playful theme with sticker-style icons and heart ratings."
+repo = "https://git.candyboudoir.com/CandyBoudoir/candyboudoir/src/branch/main/plugins/juicy/src"
+source = "https://stash.candyboudoir.com/index.yml"
+plugin_id = "Theme-Juicy"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/theme-overclock/18934"
+name = "Overclock"
+section = "themes"
+description = "Acid-yellow and cyan heads-up-display theme."
+repo = "https://git.candyboudoir.com/CandyBoudoir/candyboudoir/src/branch/main/plugins/overclock/src"
+source = "https://stash.candyboudoir.com/index.yml"
+plugin_id = "Theme-Overclock"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/dracula/1788"
+name = "Dracula"
+section = "themes"
+description = "The well-known Dracula color scheme for Stash."
+repo = "https://github.com/UncertainMongoose/dracula-for-stash/tree/main/themes/dracula"
+source = "https://uncertainmongoose.github.io/dracula-for-stash/index.yml"
+plugin_id = "dracula-theme"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/theme-pornhub/1428"
+name = "Pornhub"
+section = "themes"
+description = "Black and orange theme modeled on the site."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/themes/Theme-PornHub"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "Theme-PornHub"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/theme-moderndark/1423"
+name = "ModernDark"
+section = "themes"
+description = "Classic community dark theme."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/themes/Theme-ModernDark"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "Theme-ModernDark"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/theme-plex/1426"
+name = "Plex"
+section = "themes"
+description = "Makes Stash look like Plex."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/themes/Theme-Plex"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "Theme-Plex"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/theme-minimal/1421"
+name = "Minimal"
+section = "themes"
+description = "Pared-back community theme."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/themes/Theme-Minimal"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "Theme-Minimal"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/tag-candy/18984"
+name = "Tag Candy"
+section = "cards"
+description = "Adds glossy sticker icons to tags that don't have an image."
+repo = "https://git.candyboudoir.com/CandyBoudoir/candyboudoir/src/branch/main/plugins/tagcandy/src"
+source = "https://stash.candyboudoir.com/index.yml"
+plugin_id = "TagCandy"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/hot-cards/1380"
+name = "Hot Cards"
+section = "cards"
+description = "Highlights cards that have a chosen tag or pass a rating threshold."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/hotCards"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "hotCards"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/valkyr-scene-cards/106"
+name = "Valkyr Scene Cards"
+section = "cards"
+description = "Customizable redesign of the scene cards."
+repo = "https://github.com/Valkyr-JS/stash-plugins/tree/main/plugins/ValkyrSceneCards"
+source = "https://valkyr-js.github.io/stash-plugins/main/index.yml"
+plugin_id = "ValkyrSceneCards"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/card-eye-candy/4023"
+name = "Card Eye Candy"
+section = "cards"
+description = "Adds a 3D tilt effect to cards."
+repo = "https://github.com/codddarrr/stashapp-plugins-repo/tree/main/plugins/card-eye-candy"
+source = "https://codddarrr.github.io/stashapp-plugins-repo/main/index.yml"
+plugin_id = "card-eye-candy"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/scene-thumbnails/13756"
+name = "Scene Thumbnails"
+section = "cards"
+description = "Adds a thumbnail drawer to scene and gallery cards."
+repo = "https://github.com/706f726e6163636f756e74/stashapp-plugins/tree/main/plugins/SceneThumbnails"
+source = "https://706f726e6163636f756e74.github.io/stashapp-plugins/main/index.yml"
+plugin_id = "SceneThumbnails"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/thumbnail-previews/1947"
+name = "Thumbnail Previews"
+section = "cards"
+description = "Shows preview videos, images and gallery covers on cards."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/ThumbPreviews"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "ThumbPreviews"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/overlay-info/1602"
+name = "Overlay-info"
+section = "cards"
+description = "Shows more details on the scene card overlay."
+repo = "https://github.com/feederbox826/plugins/tree/main/plugins/overlay-info"
+source = "https://feederbox826.github.io/plugins/main/index.yml"
+plugin_id = "overlay-info"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/o-stickers/7287"
+name = "O Stickers"
+section = "cards"
+description = "Puts stickers on cards based on O count."
+repo = "https://github.com/RollainKraus/stash-plugins/tree/main/plugins/OStickers"
+source = "https://rollainkraus.github.io/stash-plugins/main/index.yml"
+plugin_id = "OStickers"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/video-banner/1927"
+name = "Video Banner"
+section = "cards"
+description = "Plays random preview clips in detail page banners."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/VideoBanner"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "VideoBanner"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/collapsable-plugin-settings/18298"
+name = "Collapsable Plugin Settings"
+section = "navigation"
+description = "Tidies the plugin settings page with collapsible sections and clearer switches."
+repo = "https://github.com/Jacksyy420/Stash-Plugins/tree/main/Plugins/collapsible-plugin-settings"
+source = "https://jacksyy420.github.io/Stash-Plugins/index.yml"
+plugin_id = "collapsible-plugin-settings"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/rebrand/1603"
+name = "Rebrand"
+section = "navigation"
+description = "Shows a name of your choice in place of \"Stash\"."
+repo = "https://github.com/feederbox826/plugins/tree/main/plugins/rebrand"
+source = "https://feederbox826.github.io/plugins/main/index.yml"
+plugin_id = "rebrand"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/external-links-enhanced/584"
+name = "External Links Enhanced"
+section = "navigation"
+description = "Adds icons for more sites to external links."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/externalLinksEnhanced"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "externalLinksEnhanced"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/randombutton/1809"
+name = "RandomButton"
+section = "navigation"
+description = "Jumps to a random scene, image, performer, studio, group, tag or gallery."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/StashRandomButton"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "random_button"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/dicer/5721"
+name = "DiceR"
+section = "navigation"
+description = "Randomizer that doesn't repeat an item until it has shown them all."
+repo = "https://github.com/Servbot91/Sakotos-Stash-Repo/tree/main/plugins/DiceR/plugins/DiceR"
+source = "https://raw.githubusercontent.com/Servbot91/Sakotos-Stash-Repo/main/plugins/manifest.yml"
+plugin_id = "DiceR"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stashnotifications/870"
+name = "StashNotifications"
+section = "navigation"
+description = "Shows a badge when plugins or scrapers have updates, and updates them from there."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/stashNotifications"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "stashNotifications"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-tv/3627"
+name = "Stash TV"
+section = "feeds"
+description = "Swipe through scenes and markers in a vertical, TikTok-style feed using your saved filters. Based on Stash Reels, with more features."
+repo = "https://github.com/secondfolder/stash-tv"
+source = "https://stashplugins.lewd.toys/stable/index.yml"
+plugin_id = "stash-tv"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stashgifs/4259"
+name = "StashGifs"
+section = "feeds"
+description = "Endless looping feed of your markers and scenes, built for phones."
+repo = "https://github.com/evolite/stashgifs/tree/master/stashgifs"
+source = "https://surging9143.codeberg.page/index.yml"
+plugin_id = "stashgifs"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/binge/14283"
+name = "Binge"
+section = "feeds"
+description = "Turns your library into a social app, with reels, stories, performer profiles and suggestions for new scenes."
+repo = "https://github.com/ordureconnoisseur/binge"
+source = "https://ordureconnoisseur.github.io/plugins/main/index.yml"
+plugin_id = "binge"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/redtok/18516"
+name = "RedTok"
+section = "feeds"
+description = "Brings RedGifs into Stash as a swipeable feed and saves clips to your library."
+repo = "https://github.com/anonym88312/stash-pmv-plugins/tree/main/plugins/redtok"
+source = "https://anonym88312.github.io/stash-pmv-plugins/index.yml"
+plugin_id = "redtok"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-reels/1555"
+name = "Stash Reels"
+section = "feeds"
+description = "Vertical, TikTok-style feed based on your saved filters. Stash TV grew out of it."
+repo = "https://github.com/Valkyr-JS/stash-plugins/tree/main/plugins/StashReels"
+source = "https://valkyr-js.github.io/stash-plugins/main/index.yml"
+plugin_id = "StashReels"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/tv-guide/17858"
+name = "TV Guide"
+section = "feeds"
+description = "Turns your library into always-on TV channels, with a program guide."
+repo = "https://github.com/hippochapel/hippo-stash-plugins/tree/main/plugins/TVGuide"
+source = "https://hippochapel.github.io/hippo-stash-plugins/main/index.yml"
+plugin_id = "TVGuide"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/scrollfeed/6160"
+name = "scrollFeed"
+section = "feeds"
+description = "Scrolling feed of clips from your favorite markers."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/mobileWallLayout"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "mobileWallLayout"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-multiview/6943"
+name = "Stash Multiview"
+section = "multiscreen"
+description = "Queue scenes from any page and play up to 16 in a minimal grid."
+repo = "https://github.com/ordureconnoisseur/plugins/tree/main/plugins/multiView"
+source = "https://ordureconnoisseur.github.io/plugins/main/index.yml"
+plugin_id = "multiView"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/dirtymultiscreen/20573"
+name = "DirtyMultiscreen"
+section = "multiscreen"
+description = "Plays any list of scenes or markers in a custom grid, with drag and drop, per-screen queues and a hands-free TV mode."
+repo = "https://github.com/dirtyground3/dirty-plugins/tree/main/plugins/DirtyMultiscreen"
+source = "https://dirtyground3.github.io/dirty-plugins/main/index.yml"
+plugin_id = "multiscreen"
+by_maintainer = true
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/media-storm/17497"
+name = "Media Storm"
+section = "multiscreen"
+description = "Live collage of random images and videos that can follow the beat of a song."
+repo = "https://github.com/anonym88312/stash-pmv-plugins/tree/main/plugins/mediaStorm"
+source = "https://anonym88312.github.io/stash-pmv-plugins/index.yml"
+plugin_id = "mediaStorm"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/sprite-tab/5587"
+name = "Sprite Tab"
+section = "player"
+description = "Adds a tab with the scene's full sprite sheet."
+repo = "https://github.com/hippochapel/hippo-stash-plugins/tree/main/plugins/SpriteTab"
+source = "https://hippochapel.github.io/hippo-stash-plugins/main/index.yml"
+plugin_id = "SpriteTab"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/auto-seek/20813"
+name = "Auto Seek"
+section = "player"
+description = "Uses a small local AI model to find where the action starts and skip the intro."
+repo = "https://github.com/mrx-31415/stash-auto-seek/tree/main/auto-seek"
+source = "https://mrx-31415.github.io/stash-plugins/main/index.yml"
+plugin_id = "auto-seek"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/floating-scene-player/3786"
+name = "Floating Scene Player"
+section = "player"
+description = "Keeps the video in a floating window while you browse."
+repo = "https://github.com/codddarrr/stashapp-plugins-repo/tree/main/plugins/floating-scene-player"
+source = "https://codddarrr.github.io/stashapp-plugins-repo/main/index.yml"
+plugin_id = "floating-scene-player"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/skip-intro/128"
+name = "Skip-intro"
+section = "player"
+description = "Skips known studio and network intros."
+repo = "https://github.com/feederbox826/plugins/tree/main/plugins/skip-intro"
+source = "https://feederbox826.github.io/plugins/main/index.yml"
+plugin_id = "skip-intro"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-open-media-player-fork/5053"
+name = "Stash Open Media Player (fork)"
+section = "player"
+description = "Opens scenes in an external player, with support for network shares."
+repo = "https://github.com/DogmaDragon/7dJx1qP-stash-plugins/tree/main/plugins/stashOpenMediaPlayer"
+source = "https://dogmadragon.github.io/7dJx1qP-stash-plugins/main/index.yml"
+plugin_id = "stashOpenMediaPlayer"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/quick-tools/16573"
+name = "Quick Tools"
+section = "player"
+description = "Keyboard and mouse shortcuts for ratings, markers, tags and queue navigation."
+repo = "https://gitlab.com/allisless0/stash-plugins/-/tree/main/plugins/QuickTools"
+source = "https://allisless0.gitlab.io/stash-plugins/main/index.yml"
+plugin_id = "QuickTools"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/videoscrollwheel/1336"
+name = "VideoScrollWheel"
+section = "player"
+description = "Changes volume or seeks with the mouse wheel."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/VideoScrollWheel"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "VideoScrollWheel"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/external-player-launcher/12206"
+name = "External Player Launcher"
+section = "player"
+description = "Launches external players from scene cards and scene pages."
+repo = "https://github.com/esumaka/stash-plugin-repo/tree/main/plugins/external-player-launcher"
+source = "https://esumaka.github.io/stash-plugin-repo/main/index.yml"
+plugin_id = "external-player-launcher"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stream-queue/4295"
+name = "Stream Queue"
+section = "player"
+description = "Builds playlists for external players such as VLC."
+repo = "https://github.com/codddarrr/stashapp-plugins-repo/tree/main/plugins/stream-queue"
+source = "https://codddarrr.github.io/stashapp-plugins-repo/main/index.yml"
+plugin_id = "stream-queue"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/theater-mode/5921"
+name = "Theater Mode"
+section = "player"
+description = "Adds a full-width button like YouTube's theater mode."
+repo = "https://github.com/hippochapel/hippo-stash-plugins/tree/main/plugins/TheaterMode"
+source = "https://hippochapel.github.io/hippo-stash-plugins/main/index.yml"
+plugin_id = "TheaterMode"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/deck-viewer/6333"
+name = "Deck Viewer"
+section = "images"
+description = "One-handed viewer that replaces the built-in image viewer. Continues the abandoned Image Deck."
+repo = "https://github.com/Servbot91/Sakotos-Stash-Repo/tree/main/plugins/Deck%20Viewer/plugins/Deck%20Viewer"
+source = "https://raw.githubusercontent.com/Servbot91/Sakotos-Stash-Repo/main/plugins/manifest.yml"
+plugin_id = "DeckViewer"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/manga-tools/24138"
+name = "Manga Tools"
+section = "images"
+description = "Adds manga fields and a configurable reader to galleries."
+repo = "https://github.com/ravenddddd/mangaTools"
+source = "https://ravenddddd.github.io/stash-plugin-repo/index.yml"
+plugin_id = "mangaTools"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/imagegallerynavigation/1857"
+name = "imageGalleryNavigation"
+section = "images"
+description = "Moves between a gallery's images from the image page."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/imageGalleryNavigation"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "imageGalleryNavigation"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/funscript-haven/5124"
+name = "Funscript Haven"
+section = "interactive"
+description = "Generates funscripts from video by analyzing motion."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/FunscriptHaven"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "funscript_haven"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-interactive-tools-main/4108"
+name = "Stash Interactive Tools"
+section = "interactive"
+description = "Adds sync offset, stroke length and multiple-script support."
+repo = "https://github.com/xtc1337/StashInteractiveTools"
+source = "https://raw.githubusercontent.com/xtc1337/StashInteractiveTools/refs/heads/next/stash.yml"
+plugin_id = "StashInteractiveTools"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/adulttime-interactive-downloader/1327"
+name = "Adulttime Interactive Downloader"
+section = "interactive"
+description = "Downloads the interactive files for Adult Time scenes."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/AdulttimeInteractiveDL"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "AdulttimeInteractiveDL"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/funscript-toolkit/16574"
+name = "Funscript Toolkit"
+section = "interactive"
+description = "Plays funscripts on vibrators and strokers through Intiface Central, or on a Handy over Wi-Fi."
+repo = "https://gitlab.com/allisless0/stash-plugins/-/tree/main/plugins/IntifaceSync"
+source = "https://allisless0.gitlab.io/stash-plugins/main/index.yml"
+plugin_id = "IntifaceSync"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/whisper-transcribe/5271"
+name = "Whisper Transcribe"
+section = "subtitles"
+description = "Creates SRT subtitles from scene audio. Needs a whisper.cpp server."
+repo = "https://github.com/Jay4242/whisper_transcribe/tree/main/plugins/whisper_transcribe"
+source = "https://jay4242.github.io/whisper_transcribe/main/index.yml"
+plugin_id = "whisper_transcribe"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/scene-translate/13855"
+name = "Scene Translate"
+section = "subtitles"
+description = "Adds translate buttons to scene and image edit pages, with a choice of six engines."
+repo = "https://github.com/k6cc/stash-jav-tools/tree/main/sceneTranslate"
+source = "https://k6cc.github.io/stash-plugins/plugins/main/index.yml"
+plugin_id = "sceneTranslate"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/ass-subtitles/6247"
+name = "ASS Subtitles"
+section = "subtitles"
+description = "Shows embedded ASS and SSA subtitles during playback."
+repo = "https://github.com/hisoka343/stashapp-subtitle-plugin-support/tree/main/plugins"
+source = "https://hisoka343.github.io/stashapp-subtitle-plugin-support/main/index.yml"
+plugin_id = "ass-subtitles"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-curator/17689"
+name = "Stash Curator"
+section = "recommend"
+description = "Learns from your history and feedback, then groups suggestions into lanes such as Best Bets and Revisit."
+repo = "https://github.com/mrx-31415/stash-curator/tree/main/plugin"
+source = "https://mrx-31415.github.io/stash-curator/index.yml"
+plugin_id = "stash-curator"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/cherry-pick/18889"
+name = "Cherry Pick"
+section = "recommend"
+description = "Fills your front page with scenes you're likely to enjoy and says why. Includes a knockout game for missing ratings."
+repo = "https://git.candyboudoir.com/CandyBoudoir/candyboudoir/src/branch/main/plugins/cherrypick/src"
+source = "https://stash.candyboudoir.com/index.yml"
+plugin_id = "CherryPick"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/restash/9008"
+name = "Restash"
+section = "recommend"
+description = "Scores how \"fresh\" scenes and performers are, so neglected ones resurface."
+repo = "https://github.com/Espionage9248/Restash/tree/main/restash"
+source = "https://espionage9248.github.io/Restash/index.yml"
+plugin_id = "restash"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-suggestions/20897"
+name = "Stash Suggestions"
+section = "recommend"
+description = "Adds rows of similar scenes, images and performers to the bottom of pages."
+repo = "https://github.com/OpenSourceLuffy/stash-plugins/tree/main/plugins/StashSuggestions"
+source = "https://opensourceluffy.github.io/stash-plugins/main/index.yml"
+plugin_id = "StashSuggestions"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-similar-scenes/4771"
+name = "Stash Similar Scenes"
+section = "recommend"
+description = "Lists scenes that share performers and tags with the current one."
+repo = "https://github.com/Serechops/Serechops-Stash/tree/main/plugins/stashSimilarScenes"
+source = "https://serechops.github.io/Serechops-Stash/index.yml"
+plugin_id = "stashSimilarScenes"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-hybrid-recommendations/7173"
+name = "Stash Hybrid Recommendations"
+section = "recommend"
+description = "Adds a recommendations tab to scene pages. Runs its own local engine."
+repo = "https://github.com/gomeng-dev/stash-recommendation-server/tree/main/plugins/StashHybridRecommendations"
+source = "https://raw.githubusercontent.com/gomeng-dev/stash-recommendation-server/main/index.yml"
+plugin_id = "stash-hybrid-recommendations"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-downloader/4913"
+name = "Stash Downloader"
+section = "download"
+description = "Downloads videos and images from a URL with yt-dlp and fills in the metadata."
+repo = "https://github.com/Codename-11/Stash-Downloader/tree/main/plugins/stash-downloader"
+source = "https://codename-11.github.io/Stash-Downloader/index.yml"
+plugin_id = "stash-downloader"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/pornpics-importer/13625"
+name = "PornPics Importer"
+section = "download"
+description = "Lets you browse, review and import full-size PornPics galleries."
+repo = "https://github.com/bprpisync/stash/tree/main/plugins/stash-ppics"
+source = "https://bprpisync.github.io/stash/main/index.yml"
+plugin_id = "stash-ppics"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-browser/4969"
+name = "Stash Browser"
+section = "download"
+description = "Browses booru sites and queues finds in Stash Downloader."
+repo = "https://github.com/Codename-11/Stash-Downloader/tree/main/plugins/stash-browser"
+source = "https://codename-11.github.io/Stash-Downloader/index.yml"
+plugin_id = "stash-browser"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/smash-subscription-manager-and-stream-handler/23421"
+name = "SMASH"
+section = "download"
+description = "Lists scenes from your streaming subscriptions and opens them on the studio's site. Stores metadata only."
+repo = "https://github.com/goodtimes2/SMASH/tree/main/plugins/smash"
+source = "https://goodtimes2.github.io/SMASH/main/index.yml"
+plugin_id = "smash"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/ascension/6714"
+name = "Ascension"
+section = "ranking"
+description = "Tier-based ranking with live matchmaking and leaderboards. A heavily extended HotOrNot fork."
+repo = "https://github.com/Servbot91/Sakotos-Stash-Repo/tree/main/plugins/Ascension/plugins/Ascension/Release"
+source = "https://raw.githubusercontent.com/Servbot91/Sakotos-Stash-Repo/main/plugins/manifest.yml"
+plugin_id = "Ascension"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-battle/5180"
+name = "Stash Battle"
+section = "ranking"
+description = "Ranks scenes through head-to-head votes, with Elo scores, tiers, stats and records."
+repo = "https://github.com/dtt-git/stash-battle/tree/main/plugins/stash-battle"
+source = "https://dtt-git.github.io/stash-battle/main/index.yml"
+plugin_id = "stash-battle"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/hotornot/5265"
+name = "HotOrNot"
+section = "ranking"
+description = "Ranks performers and images with Elo in Swiss, Gauntlet or Champion mode."
+repo = "https://github.com/lowgrade12/hot-or-not/tree/main/plugins/hotornot"
+source = "https://lowgrade12.github.io/hot-or-not/main/index.yml"
+plugin_id = "hotornot"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/advanced-rating/7607"
+name = "Advanced Rating"
+section = "ranking"
+description = "Rates scenes and performers on weighted criteria and works out the overall score."
+repo = "https://github.com/ordureconnoisseur/plugins/tree/main/plugins/advancedRating"
+source = "https://ordureconnoisseur.github.io/plugins/main/index.yml"
+plugin_id = "advancedRating"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-auto-rater/7212"
+name = "Stash Auto Rater"
+section = "ranking"
+description = "Rates performers, studios, groups and galleries from your scene and image ratings."
+repo = "https://codeberg.org/surging9143/stashAutoRater"
+source = "https://surging9143.codeberg.page/index.yml"
+plugin_id = "stashAutoRater"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/xenith/15172"
+name = "Xenith"
+section = "ranking"
+description = "Head-to-head Elo ranking that sorts performers or scenes into six tiers."
+repo = "https://github.com/gq1869/stashapp-xenith"
+source = "https://gq1869.github.io/stashapp-xenith/stable/index.yml"
+plugin_id = "xenith"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/o-stats/4766"
+name = "O Stats"
+section = "stats"
+description = "Turns the Stats page into a dashboard of O's, watch time, streaks and trends."
+repo = "https://github.com/sanjiswe/plugins/tree/main/plugins/ostats"
+source = "https://sanjiswe.github.io/plugins/main/index.yml"
+plugin_id = "ostats"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/insights/18523"
+name = "Insights"
+section = "stats"
+description = "Shows your habits, what works for you and library health, with a duplicate cleaner."
+repo = "https://gitlab.com/allisless0/stash-plugins/-/tree/main/plugins/Insights"
+source = "https://allisless0.gitlab.io/stash-plugins/main/index.yml"
+plugin_id = "Insights"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stats-enhancer/3861"
+name = "Stats Enhancer"
+section = "stats"
+description = "Adds country, age and timeline charts with interactive filters."
+repo = "https://github.com/dmanitoba/stash_plugins/tree/main/plugins/stats_enhancer"
+source = "https://dmanitoba.github.io/stash_plugins/main/index.yml"
+plugin_id = "stats_enhancer"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-unwrapped/17195"
+name = "Stash Unwrapped"
+section = "stats"
+description = "Year in review as a deck of posters, worked out in your browser."
+repo = "https://codeberg.org/HeMan/stash-unwrapped"
+source = "https://heman.codeberg.page/stash-plugins/index.yml"
+plugin_id = "unwrapped"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/dirtystats/19844"
+name = "DirtyStats"
+section = "stats"
+description = "Customizable dashboard with your own widgets, plus a page for every statistic."
+repo = "https://github.com/dirtyground3/dirty-plugins/tree/main/plugins/DirtyStats"
+source = "https://dirtyground3.github.io/dirty-plugins/main/index.yml"
+plugin_id = "dirtyStats"
+by_maintainer = true
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/individual-o/21221"
+name = "Individual O"
+section = "stats"
+description = "Tracks O's per performer instead of per scene."
+repo = "https://github.com/xwanda23x/stash-individual-o/tree/main/plugins/IndividualO"
+source = "https://xwanda23x.github.io/stash-individual-o/main/index.yml"
+plugin_id = "IndividualO"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-dashboard/7163"
+name = "Stash Dashboard"
+section = "stats"
+description = "Adds a dashboard with performer highlights, top tags and release timelines."
+repo = "https://github.com/RollainKraus/stash-plugins/tree/main/plugins/StashDashboard"
+source = "https://rollainkraus.github.io/stash-plugins/main/index.yml"
+plugin_id = "StashDashboard"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/performer-network/17893"
+name = "Performer Network"
+section = "stats"
+description = "Draws a graph of who has worked with whom."
+repo = "https://github.com/max-dev42/stash-performer-network/tree/main/plugin"
+source = "https://max-dev42.github.io/stash-plugins/index.yml"
+plugin_id = "stash-performer-network"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/climax-bridge/14249"
+name = "Climax Bridge"
+section = "stats"
+description = "Tracks whole sessions, trends and records. Needs the separate Climax app."
+repo = "https://github.com/pineapplestorm/pineapplestorm-stash-plugins/tree/main/plugins/climax-bridge"
+source = "https://pineapplestorm.github.io/pineapplestorm-stash-plugins/main/index.yml"
+plugin_id = "climax-bridge"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/extended-stats/1412"
+name = "Extended Stats"
+section = "stats"
+description = "Adds a few more numbers to the Stats page."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/stats"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "stats"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/lockdown/18351"
+name = "Lockdown"
+section = "games"
+description = "Locks Stash to one performer, studio or tag until you finish the run."
+repo = "https://gitlab.com/allisless0/stash-plugins/-/tree/main/plugins/Lockdown"
+source = "https://allisless0.gitlab.io/stash-plugins/main/index.yml"
+plugin_id = "Lockdown"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash/21804"
+name = "Stash+"
+section = "games"
+description = "Adds achievements, yearly rankings and recommendations."
+repo = "https://github.com/stashplus/stashplus"
+source = "https://stashplus.github.io/stashplus/index.yml"
+plugin_id = "stashPlus"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/o-cheevs/19027"
+name = "O Cheevs"
+section = "games"
+description = "Adds achievements to Stash."
+repo = "https://github.com/sanjiswe/plugins/tree/main/plugins/ocheevs"
+source = "https://sanjiswe.github.io/plugins/main/index.yml"
+plugin_id = "ocheevs"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-ai/1392"
+name = "Stash AI"
+section = "ai"
+description = "Suggests tags and markers from a scene's images. Uses a hosted Hugging Face Space by default."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/stashAI"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "stashai"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/better-organizing-ai-add-on-local-ai/21161"
+name = "Better Organizing AI Add-on"
+section = "ai"
+description = "Tags scenes and images, writes titles, and recognizes faces and studios. Runs on your own machine with Ollama."
+repo = "https://github.com/OpenSourceLuffy/stash-plugins/tree/main/plugins/BetterTaggingAI"
+source = "https://opensourceluffy.github.io/stash-plugins/main/index.yml"
+plugin_id = "BetterTaggingAI"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/aioverhaul/4847"
+name = "AIOverhaul"
+section = "ai"
+description = "Framework for running AI tagging and other plugins. Needs the separate AI server."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/AIOverhaul"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "AIOverhaul"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/visage/11785"
+name = "Visage"
+section = "ai"
+description = "Matches a face to known performers. Runs in the cloud, or on your own server if you set one up."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/visage"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "visage"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/haven-vlm-connector/5464"
+name = "Haven VLM Connector"
+section = "ai"
+description = "Tags videos with a vision-language model, through any OpenAI-compatible endpoint, local or hosted."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/AHavenVLMConnector"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "ahavenvlmconnector"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stashnet/23089"
+name = "StashNet"
+section = "ai"
+description = "Local machine-learning features for Stash, shared with other plugins through an API."
+repo = "https://github.com/evolite/stashnet/tree/main/stashnet"
+source = "https://surging9143.codeberg.page/index.yml"
+plugin_id = "stashnet"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-sense/5845"
+name = "Stash Sense"
+section = "ai"
+description = "Identifies performers by face and finds duplicates on your own hardware. Early beta. Needs a Docker container."
+repo = "https://github.com/carrotwaxr/stash-sense"
+source = "https://carrotwaxr.github.io/stash-sense/plugin/index.yml"
+plugin_id = "stash-sense"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/fasttag/14957"
+name = "FastTag"
+section = "tags"
+description = "Edits tags, performers, studios and galleries from scene cards, with smart suggestions."
+repo = "https://github.com/kmarsh2311/my-stash-plugins"
+source = "https://kmarsh2311.github.io/my-stash-plugins/index.yml"
+plugin_id = "mypluginrc"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/role-tagger/10964"
+name = "Role Tagger"
+section = "tags"
+description = "Tags each performer's role in a scene or image, and scrapes roles from IAFD and GEVI."
+repo = "https://codeberg.org/HeMan/role-tagger"
+source = "https://heman.codeberg.page/stash-plugins/index.yml"
+plugin_id = "role-tagger"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/fast-tagger/3737"
+name = "Fast Tagger"
+section = "tags"
+description = "Adds a quick tag editor, so you don't have to search for tags."
+repo = "https://github.com/spaceyuck/stash-plugins/tree/master/plugins/FastTagger"
+source = "https://spaceyuck.github.io/stash-plugins/index.yml"
+plugin_id = "FastTagger"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/tag-manager/4801"
+name = "Tag Manager"
+section = "tags"
+description = "Matches local tags with a stash-box and cleans them up in bulk."
+repo = "https://github.com/carrotwaxr/stash-plugins/tree/main/plugins/tagManager"
+source = "https://carrotwaxr.github.io/stash-plugins/stable/index.yml"
+plugin_id = "tagManager"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stashdb-tag-import/126"
+name = "StashDB Tag Import"
+section = "tags"
+description = "Imports over 2,000 curated tags with descriptions from StashDB."
+repo = "https://github.com/Serechops/Serechops-Stash/tree/main/plugins/stashDBTagImport"
+source = "https://serechops.github.io/Serechops-Stash/index.yml"
+plugin_id = "stashDBTagImport"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/custom-tags-manager/6530"
+name = "Custom Tags Manager"
+section = "tags"
+description = "Adds a page to preview and edit your whole tag hierarchy."
+repo = "https://github.com/RollainKraus/stash-plugins/tree/main/plugins/CustomTagsManager"
+source = "https://rollainkraus.github.io/stash-plugins/main/index.yml"
+plugin_id = "CustomTagsManager"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/tagcopypaste/1858"
+name = "tagCopyPaste"
+section = "tags"
+description = "Adds copy and paste buttons to tag fields."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/tagCopyPaste"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "tagCopyPaste"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/tag-scenes-from-performer-tags/1413"
+name = "Tag Scenes From Performer Tags"
+section = "tags"
+description = "Copies performer tags to their scenes."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/tagScenesWithPerfTags"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "tagScenesWithPerfTags"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/performer-tags-overhaul/6407"
+name = "Performer Tags Overhaul"
+section = "tags"
+description = "Hierarchical, toggle-based tagging for performers."
+repo = "https://github.com/RollainKraus/stash-plugins/tree/main/plugins/PerformerTagsOverhaul"
+source = "https://rollainkraus.github.io/stash-plugins/main/index.yml"
+plugin_id = "PerformerTagsOverhaul"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/tag-video/1613"
+name = "Tag-video"
+section = "tags"
+description = "Lets tags use videos as their image."
+repo = "https://github.com/feederbox826/plugins/tree/main/plugins/tag-video"
+source = "https://feederbox826.github.io/plugins/main/index.yml"
+plugin_id = "tag-video"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/tag-import/1612"
+name = "Tag-import"
+section = "tags"
+description = "Imports an opinionated set of tag images and videos."
+repo = "https://github.com/feederbox826/plugins/tree/main/plugins/tag-import"
+source = "https://feederbox826.github.io/plugins/main/index.yml"
+plugin_id = "tag-import"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/easytag/1778"
+name = "EasyTag"
+section = "tags"
+description = "Adds shortcuts for the tags you use most."
+repo = "https://github.com/S3L3CT3DLoves/stashPlugins/tree/main/plugins/QuickEdit"
+source = "https://s3l3ct3dloves.github.io/stashPlugins/stable/index.yml"
+plugin_id = "easytag"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/performers-toolkit/18939"
+name = "Performers Toolkit"
+section = "performers"
+description = "Adds a stats tab and picture editor to performer pages, and finds performers to link to a stash-box."
+repo = "https://gitlab.com/allisless0/stash-plugins/-/tree/main/plugins/PerformersToolkit"
+source = "https://allisless0.gitlab.io/stash-plugins/main/index.yml"
+plugin_id = "PerformersToolkit"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stashdb-performer-gallery/1411"
+name = "Stashdb performer gallery"
+section = "performers"
+description = "Downloads performer images from StashDB or another stash-box into a gallery."
+repo = "https://github.com/stashapp/CommunityScripts/blob/main/plugins/stashdb-performer-gallery"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "stashdb-performer-gallery"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/performer-body-calculator/1633"
+name = "Performer Body Calculator"
+section = "performers"
+description = "Tags performers by body type using their measurements."
+repo = "https://github.com/stg-annon/StashScripts/tree/main/plugins/performerBodyCalculator"
+source = "https://stg-annon.github.io/StashScripts/stable/index.yml"
+plugin_id = "performer_body_calculator"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/skextra-multiple-performer-images/5923"
+name = "skExtra - Multiple-Performer-Images"
+section = "performers"
+description = "Stores several images per performer and manages them on the performer page."
+repo = "https://github.com/shinekokunoichi/stash-plugins/tree/main/plugins/Extra/Multiple-Performer-Images"
+source = "https://shinekokunoichi.github.io/stash-plugins/main/index.yml"
+plugin_id = "skExtra - Multiple-Performer-Images"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-mergers/241"
+name = "Stash Mergers"
+section = "performers"
+description = "Merges duplicate performers and lets you choose what to keep."
+repo = "https://github.com/Valkyr-JS/stash-plugins/tree/main/plugins/StashMergers"
+source = "https://valkyr-js.github.io/stash-plugins/main/index.yml"
+plugin_id = "stashmergers"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/add-secondary-performer-image/3996"
+name = "Add secondary performer image"
+section = "performers"
+description = "Adds a second image to the performer page."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/SecondaryPerformerImage"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "SecondaryPerformerImage"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/performer-image-search/4581"
+name = "Performer Image Search"
+section = "performers"
+description = "Searches several sites for performer images and sets them from the performer page."
+repo = "https://github.com/carrotwaxr/stash-plugins/tree/main/plugins/performerImageSearch"
+source = "https://carrotwaxr.github.io/stash-plugins/stable/index.yml"
+plugin_id = "performerImageSearch"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/performer-age/3308"
+name = "Performer-age"
+section = "performers"
+description = "Tags performers with their age."
+repo = "https://github.com/feederbox826/plugins/tree/main/plugins/performer-age"
+source = "https://feederbox826.github.io/plugins/main/index.yml"
+plugin_id = "performer-age"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/extra-performer-info/1332"
+name = "Extra Performer Info"
+section = "performers"
+description = "Adds award details from Wikidata."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/ExtraPerformerInfo"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "extraPerformerInfo"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stashdb-sync/8759"
+name = "StashDB Sync"
+section = "performers"
+description = "Keeps favorite performers and studios in sync with stash-boxes, in both directions."
+repo = "https://codeberg.org/surging9143/StashDBSync"
+source = "https://surging9143.codeberg.page/index.yml"
+plugin_id = "stashDBSync"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/scene-tagger/16414"
+name = "Scene Tagger"
+section = "scenes"
+description = "Scrapes many scenes in a row, falls back across several scrapers, and lets you review each result."
+repo = "https://github.com/jojo-topo/stash-plugins/tree/master/sceneTagger"
+source = "https://raw.githubusercontent.com/jojo-topo/stash-plugins/master/index.yml"
+plugin_id = "sceneTagger"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/nfosceneparser/1385"
+name = "nfoSceneParser"
+section = "scenes"
+description = "Fills in scene details from NFO files or filename patterns."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/nfoSceneParser"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "nfoSceneParser"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-batch-save-fork/5048"
+name = "Stash Batch Save (fork)"
+section = "scenes"
+description = "Adds a batch save button to the built-in Tagger."
+repo = "https://github.com/DogmaDragon/7dJx1qP-stash-plugins/tree/main/plugins/stashBatchSave"
+source = "https://dogmadragon.github.io/7dJx1qP-stash-plugins/main/index.yml"
+plugin_id = "stashBatchSave"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/filename-parser/1378"
+name = "Filename parser"
+section = "scenes"
+description = "Reads studio, date, performers and title from the filename."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/filenameParser"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "filenameParser"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/scenes-toolkit/18896"
+name = "Scenes Toolkit"
+section = "scenes"
+description = "Finds details for scenes StashDB can't match, by fingerprint and then by filename."
+repo = "https://gitlab.com/allisless0/stash-plugins/-/tree/main/plugins/SceneToolkit"
+source = "https://allisless0.gitlab.io/stash-plugins/main/index.yml"
+plugin_id = "SceneToolkit"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/bulk-image-scrape/1339"
+name = "Bulk Image Scrape"
+section = "scenes"
+description = "Runs an image scraper across all your images."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/bulkImageScrape"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "BulkImageScrape"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/flexible-date-input/1819"
+name = "Flexible Date Input"
+section = "scenes"
+description = "Offers to fix the format when you type a date Stash doesn't accept."
+repo = "https://github.com/QxxxGit/stash-plugins/tree/main/plugins/flexibleDateInput"
+source = "https://qxxxgit.github.io/stash-plugins/index.yml"
+plugin_id = "flexibleDateInput"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/scrapelens/7329"
+name = "ScrapeLens"
+section = "scenes"
+description = "Highlights word-by-word changes when you compare scraped descriptions."
+repo = "https://github.com/rchrdcho/StashPlugins/tree/master/plugins/ScrapeLens"
+source = "https://rchrdcho.github.io/StashPlugins/main/index.yml"
+plugin_id = "ScrapeLens"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/the-porn-db-markers/1335"
+name = "The Porn DB Markers"
+section = "markers"
+description = "Syncs markers from ThePornDB."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/TPDBMarkers"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "TPDBMarkers"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/timestamp-trade/1415"
+name = "Timestamp Trade"
+section = "markers"
+description = "Syncs markers with the shared timestamp.trade database."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/timestampTrade"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "timestampTrade"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/quick-marker/7347"
+name = "Quick Marker"
+section = "markers"
+description = "Creates markers from presets with keyboard shortcuts."
+repo = "https://github.com/PepegaSan/Stash-Folder-Sidebar-Plugin/tree/main/plugins/quickMarkers"
+source = "https://pepegasan.github.io/Stash-Folder-Sidebar-Plugin/main/index.yml"
+plugin_id = "quickMarkers"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/scene-marker-tags-to-scene/1382"
+name = "Scene Marker Tags to Scene"
+section = "markers"
+description = "Adds a marker's main tag to its scene."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/markerTagToScene"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "markerTagToScene"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/group-management/4332"
+name = "Group Management"
+section = "groups"
+description = "Makes groups from selected scenes and copies details between them."
+repo = "https://github.com/Misofist/misofist-stash-plugins/tree/main/plugins/groupManagement"
+source = "https://misofist.github.io/misofist-stash-plugins/index.yml"
+plugin_id = "groupManagement"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/studio-tools/13862"
+name = "Studio Tools"
+section = "groups"
+description = "Merges duplicate studios and updates them from StashDB, ThePornDB or JAVStash."
+repo = "https://github.com/k6cc/stash-jav-tools/tree/main/studioTools"
+source = "https://k6cc.github.io/stash-plugins/plugins/main/index.yml"
+plugin_id = "studioTools"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/tag-images-from-galleries/6024"
+name = "Tag Images from Galleries"
+section = "groups"
+description = "Copies gallery tags to the images inside."
+repo = "https://github.com/Servbot91/Sakotos-Stash-Repo/tree/main/plugins/TagImagesFromGalleries/plugins/tagImagesFromGalleries"
+source = "https://raw.githubusercontent.com/Servbot91/Sakotos-Stash-Repo/main/plugins/manifest.yml"
+plugin_id = "TagImagesFromGalleries"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/movies-toolkit/18679"
+name = "Movies Toolkit"
+section = "groups"
+description = "Finds the movie each scene belongs to, then adds covers, details and scene numbers."
+repo = "https://gitlab.com/allisless0/stash-plugins/-/tree/main/plugins/Movies"
+source = "https://allisless0.gitlab.io/stash-plugins/main/index.yml"
+plugin_id = "Movies"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/gallery-date-parser/1330"
+name = "Gallery Date Parser"
+section = "groups"
+description = "Finds dates in gallery paths and filenames."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/DateParser"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "date_parser"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/gallery-linker/3738"
+name = "Gallery Linker"
+section = "groups"
+description = "Links galleries to matching scenes and performers."
+repo = "https://github.com/Voidimproper/stash-plugins/tree/main/plugins/GalleryLinker"
+source = "https://voidimproper.github.io/stash-plugins/main/index.yml"
+plugin_id = "gallery_linker"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/librarian/13453"
+name = "Librarian"
+section = "renaming"
+description = "Renames scene, gallery and image files from rules you set up inside Stash. No config files."
+repo = "https://github.com/Maista6969/plugins/tree/main/librarian"
+source = "https://maista6969.github.io/plugins/main/index.yml"
+plugin_id = "librarian"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/rename-file-on-update/2563"
+name = "Rename File on Update"
+section = "renaming"
+description = "Simple renamer that runs when a scene is updated and uses Stash's own rename feature."
+repo = "https://github.com/stash-of-awesomeness/stash-plugins/tree/main/plugins/rename-file-on-update"
+source = "https://stash-of-awesomeness.github.io/stash-plugins/main/index.yml"
+plugin_id = "rename-file-on-update"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/renameronupdate/1754"
+name = "renamerOnUpdate"
+section = "renaming"
+description = "Template-based renaming and moving with many options. Set up in a Python config file."
+repo = "https://github.com/f4bio/stash-plugins/tree/main/plugins/renamerOnUpdate"
+source = "https://f4bio.github.io/stash-plugins/main/index.yml"
+plugin_id = "renamerOnUpdate"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/renamefile/1334"
+name = "RenameFile"
+section = "renaming"
+description = "Renames one file at a time when you edit its title."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/RenameFile"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "renamefile"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/dupefinder/6182"
+name = "DupeFinder"
+section = "duplicates"
+description = "Finds scenes with the same title, date and studio, suggests which to keep, and merges the rest."
+repo = "https://github.com/zzzinsCode/stashapp-plugins/tree/main/plugins/DupeFinder"
+source = "https://zzzinscode.github.io/stashapp-plugins/main/index.yml"
+plugin_id = "DupeFinder"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/dupfilemanager/1331"
+name = "DupFileManager"
+section = "duplicates"
+description = "Reports, tags, merges or deletes duplicate files, with many options."
+repo = "https://github.com/stashapp/CommunityScripts/blob/main/plugins/DupFileManager"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "DupFileManager"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/addtional-files-deleter/1337"
+name = "Additional Files Deleter"
+section = "duplicates"
+description = "Deletes the extra files attached to a scene or image."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/additionalFilesDeleter"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "deleter"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/dupefinder-revamp/16990"
+name = "DupeFinder Revamp"
+section = "duplicates"
+description = "DupeFinder fork that can delete single files from a scene without removing the scene."
+repo = "https://github.com/lucasnegrao/stashapp-plugin-dupefinder-revamp"
+source = "https://lucasnegrao.github.io/stashapp-plugins/main/index.yml"
+plugin_id = "DupeFinderRevamp"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/filemonitor/1333"
+name = "FileMonitor"
+section = "automation"
+description = "Watches your library folders for changes and runs scheduled tasks."
+repo = "https://github.com/stashapp/CommunityScripts/blob/main/plugins/FileMonitor"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "filemonitor"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/watchtower/16357"
+name = "WatchTower"
+section = "automation"
+description = "Watches and imports from several download folders, tracks moved files and renames them."
+repo = "https://github.com/kmarsh2311/watchtower"
+source = "https://kmarsh2311.github.io/my-stash-plugins/index.yml"
+plugin_id = "librarymanager"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-scheduler/7059"
+name = "Stash Scheduler"
+section = "automation"
+description = "Runs scheduled scans, with an optional identify step after each one."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/stash-scheduler"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "stash-scheduler"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/pythondepmanager/1801"
+name = "PythonDepManager"
+section = "automation"
+description = "Installs the Python packages that other plugins need."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/PythonDepManager"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "PythonDepManager"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/pmv-generator/17502"
+name = "PMV Generator"
+section = "create"
+description = "Cuts clips from your library to the beat of a song and saves the result as a scene."
+repo = "https://github.com/anonym88312/stash-pmv-plugins/tree/main/plugins/pmvGenerator"
+source = "https://anonym88312.github.io/stash-pmv-plugins/index.yml"
+plugin_id = "pmvGenerator"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/pmv-creator/19200"
+name = "PMV Creator"
+section = "create"
+description = "Beat-grid editor for arranging scenes and markers by hand."
+repo = "https://github.com/PepegaSan/Stash-Folder-Sidebar-Plugin/tree/main/plugins/pmv-creator"
+source = "https://pepegasan.github.io/Stash-Folder-Sidebar-Plugin/main/index.yml"
+plugin_id = "pmv-creator"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/markerclipper/9231"
+name = "markerClipper"
+section = "create"
+description = "Exports a marker as a video clip in one click."
+repo = "https://github.com/fishnetfetish/stash-plugins/tree/main/plugins/markerClipper"
+source = "https://fishnetfetish.github.io/stash-plugins/main/index.yml"
+plugin_id = "markerClipper"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/mcmetadata/1751"
+name = "mcMetadata"
+section = "servers"
+description = "Writes metadata for Jellyfin and Emby, and can organize files too."
+repo = "https://github.com/carrotwaxr/stash-plugins/tree/main/plugins/mcMetadata"
+source = "https://carrotwaxr.github.io/stash-plugins/stable/index.yml"
+plugin_id = "mcMetadata"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash2plex/5597"
+name = "Stash2Plex"
+section = "servers"
+description = "Queues scene changes in Stash and syncs them to Plex."
+repo = "https://github.com/trek-e/Stash2Plex"
+source = "https://raw.githubusercontent.com/trek-e/Stash2Plex/main/index.yml"
+plugin_id = "Stash2Plex"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/plex-sync/1926"
+name = "Plex Sync"
+section = "servers"
+description = "Refreshes Plex when a scene changes. Needs the Stash Plex agent."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/PlexSync"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "PlexSync"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/sfw-switch/4658"
+name = "SFW Switch"
+section = "privacy"
+description = "Blurs images and text from a menu button, and can mute audio."
+repo = "https://github.com/stashapp/CommunityScripts/tree/main/plugins/SFWSwitch"
+source = "https://stashapp.github.io/CommunityScripts/stable/index.yml"
+plugin_id = "sfwswitch"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/privacy-blur/20871"
+name = "Privacy Blur"
+section = "privacy"
+description = "One switch that blurs every cover, photo and video."
+repo = "https://github.com/OpenSourceLuffy/stash-plugins/tree/main/plugins/PrivacyBlur"
+source = "https://opensourceluffy.github.io/stash-plugins/main/index.yml"
+plugin_id = "PrivacyBlur"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/peekaboo/21027"
+name = "Peekaboo"
+section = "privacy"
+description = "Replaces images with generated art, and can hide titles and names."
+repo = "https://github.com/k6cc/stash-jav-tools/tree/main/peekaboo"
+source = "https://k6cc.github.io/stash-plugins/plugins/main/index.yml"
+plugin_id = "peekaboo"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stashy-ios-tvos-player-app-for-stash/4222"
+name = "Stashy"
+section = "mobile"
+description = "iPhone, iPad, Apple TV and Android app. Free, with paid extras."
+repo = "https://github.com/1letzgo/stashy"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/android-fire-tv-client-for-stash/199"
+name = "StashAppAndroidTV"
+section = "mobile"
+description = "Full client for Android TV and Fire TV that also runs on phones and tablets."
+repo = "https://github.com/damontecres/StashAppAndroidTV"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stashflow-a-flutter-based-android-client-for-stash/6276"
+name = "StashFlow"
+section = "mobile"
+description = "Client for Android, desktop and web."
+repo = "https://github.com/Alchemist-Aloha/StashFlow"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-android-player/7174"
+name = "Stash Android Player"
+section = "mobile"
+description = "Android app with search, queues and a shorts feed."
+repo = "https://github.com/gomeng-dev/stash-player-android"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/mirage-player-a-tvos-ios-stash-app/6393"
+name = "Mirage Player"
+section = "mobile"
+description = "Paid Apple TV, iPhone and iPad app."
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/sash-android-client/2620"
+name = "Sash"
+section = "mobile"
+description = "Android app. Connecting it to Stash needs a paid subscription."
+repo = "https://github.com/sashapp/sash"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stashxr-native-stash-vr-app/6801"
+name = "StashXR"
+section = "vr"
+description = "Paid native VR app for Quest, Pico, Steam Frame and PC VR."
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-vr/1894"
+name = "Stash-VR"
+section = "vr"
+description = "Connects your library to VR players such as HereSphere and DeoVR."
+repo = "https://github.com/o-fl0w/stash-vr"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-vr-companion/3261"
+name = "stash-vr-companion"
+section = "vr"
+description = "Web app that connects Stash to DeoVR and HereSphere."
+repo = "https://github.com/Tweeticoats/stash-vr-companion"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/peek-stash-browser/4018"
+name = "Peek"
+section = "web"
+description = "Web browser for Stash with multiple users, playlists and per-user settings."
+repo = "https://github.com/carrotwaxr/peek-stash-browser"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-marker-studio/2606"
+name = "Stash Marker Studio"
+section = "web"
+description = "Web app for reviewing and editing markers quickly, including AI-made ones."
+repo = "https://github.com/MinasukiHikimuna/stash-marker-studio"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/vidvana-encrypted-desktop-grid-player-with-stash-integration/6442"
+name = "VidVana"
+section = "web"
+description = "Windows and macOS grid player. The Stash connection needs the paid version."
+repo = "https://github.com/thefly666/vidvana-releases"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/climax-stats-tracker/14335"
+name = "Climax"
+section = "web"
+description = "Desktop or Docker app that tracks viewing sessions. Pairs with Climax Bridge."
+repo = "https://github.com/pineapplestorm/climax"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-jellyfin-proxy/4660"
+name = "Stash-Jellyfin Proxy"
+section = "web"
+description = "Lets Jellyfin apps such as Infuse connect to Stash."
+repo = "https://github.com/feldorn/Stash-Jellyfin-Proxy"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/jellyfin-plugin-stash/1480"
+name = "Jellyfin.Plugin.Stash"
+section = "web"
+description = "Jellyfin plugin that pulls metadata from Stash."
+repo = "https://github.com/DirtyRacer1337/Jellyfin.Plugin.Stash"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stashplexagent-bundle/1479"
+name = "StashPlexAgent.bundle"
+section = "web"
+description = "Plex agent that pulls metadata from Stash."
+repo = "https://github.com/Darklyter/StashPlexAgent.bundle"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-mcp-server/3638"
+name = "Stash MCP Server"
+section = "web"
+description = "Lets AI assistants query your library."
+repo = "https://github.com/donlothario/stash_mcp_server"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-s6-container/138"
+name = "stash-s6"
+section = "web"
+description = "Docker image with hardware acceleration and Python set up for plugins."
+repo = "https://github.com/feederbox826/stash-s6"
+
+[[plugin]]
+forum = "https://discourse.stashapp.cc/t/stash-checker/3171"
+name = "Stash Checker"
+section = "userscripts"
+description = "Marks scenes and performers you already have while you browse other sites."
+repo = "https://github.com/timo95/stash-checker"

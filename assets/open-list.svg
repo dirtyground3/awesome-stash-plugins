@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="56" viewBox="0 0 400 56" role="img" aria-label="Search, filter and sort the list">
+  <rect width="400" height="56" rx="8" fill="#0a5fa8"/>
+  <g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round">
+    <circle cx="38" cy="26" r="8"/>
+    <path d="m44 32 7 7"/>
+  </g>
+  <text x="214" y="35" fill="#fff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle">Search, filter and sort the list</text>
+</svg>

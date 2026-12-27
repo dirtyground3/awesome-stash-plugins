@@ -1,0 +1,663 @@
+{
+ "refreshed": "2026-12-27",
+ "links": {
+  "https://github.com/1letzgo/stashy": {
+   "stars": 72,
+   "updated": "2026-12-27"
+  },
+  "https://github.com/706f726e6163636f756e74/stashapp-plugins/tree/main/plugins/SceneThumbnails": {
+   "stars": 0,
+   "updated": "2026-08-28"
+  },
+  "https://github.com/Alchemist-Aloha/StashFlow": {
+   "stars": 98,
+   "updated": "2026-12-25"
+  },
+  "https://github.com/Codename-11/Stash-Downloader/tree/main/plugins/stash-browser": {
+   "stars": 19,
+   "updated": "2026-01-02"
+  },
+  "https://github.com/Codename-11/Stash-Downloader/tree/main/plugins/stash-downloader": {
+   "stars": 19,
+   "updated": "2026-02-21"
+  },
+  "https://github.com/Darklyter/StashPlexAgent.bundle": {
+   "stars": 105,
+   "updated": "2026-12-07"
+  },
+  "https://github.com/DirtyRacer1337/Jellyfin.Plugin.Stash": {
+   "stars": 86,
+   "updated": "2026-09-10"
+  },
+  "https://github.com/DogmaDragon/7dJx1qP-stash-plugins/tree/main/plugins/stashBatchSave": {
+   "stars": 11,
+   "updated": "2026-06-06"
+  },
+  "https://github.com/DogmaDragon/7dJx1qP-stash-plugins/tree/main/plugins/stashOpenMediaPlayer": {
+   "stars": 11,
+   "updated": "2026-07-22"
+  },
+  "https://github.com/Espionage9248/Restash/tree/main/restash": {
+   "stars": 1,
+   "updated": "2026-12-23"
+  },
+  "https://github.com/Jacksyy420/Stash-Plugins/tree/main/Plugins/collapsible-plugin-settings": {
+   "stars": 2,
+   "updated": "2026-12-11"
+  },
+  "https://github.com/Jay4242/whisper_transcribe/tree/main/plugins/whisper_transcribe": {
+   "stars": 5,
+   "updated": "2026-01-14"
+  },
+  "https://github.com/Maista6969/plugins/tree/main/librarian": {
+   "stars": 2,
+   "updated": "2026-11-30"
+  },
+  "https://github.com/MinasukiHikimuna/stash-marker-studio": {
+   "stars": 33,
+   "updated": "2025-10-06"
+  },
+  "https://github.com/Misofist/misofist-stash-plugins/tree/main/plugins/groupManagement": {
+   "stars": 4,
+   "updated": "2025-11-12"
+  },
+  "https://github.com/OpenSourceLuffy/stash-plugins/tree/main/plugins/BetterTaggingAI": {
+   "stars": 7,
+   "updated": "2026-12-23"
+  },
+  "https://github.com/OpenSourceLuffy/stash-plugins/tree/main/plugins/ModernUI": {
+   "stars": 7,
+   "updated": "2026-12-23"
+  },
+  "https://github.com/OpenSourceLuffy/stash-plugins/tree/main/plugins/PrivacyBlur": {
+   "stars": 7,
+   "updated": "2026-12-16"
+  },
+  "https://github.com/OpenSourceLuffy/stash-plugins/tree/main/plugins/StashSuggestions": {
+   "stars": 7,
+   "updated": "2026-12-14"
+  },
+  "https://github.com/PepegaSan/Stash-Folder-Sidebar-Plugin/tree/main/plugins/pmv-creator": {
+   "stars": 2,
+   "updated": "2026-11-16"
+  },
+  "https://github.com/PepegaSan/Stash-Folder-Sidebar-Plugin/tree/main/plugins/quickMarkers": {
+   "stars": 2,
+   "updated": "2026-11-07"
+  },
+  "https://github.com/QxxxGit/stash-plugins/tree/main/plugins/flexibleDateInput": {
+   "stars": 19,
+   "updated": "2026-04-07"
+  },
+  "https://github.com/RollainKraus/stash-plugins/tree/main/plugins/CustomTagsManager": {
+   "stars": 9,
+   "updated": "2026-06-29"
+  },
+  "https://github.com/RollainKraus/stash-plugins/tree/main/plugins/OStickers": {
+   "stars": 9,
+   "updated": "2026-07-02"
+  },
+  "https://github.com/RollainKraus/stash-plugins/tree/main/plugins/PerformerTagsOverhaul": {
+   "stars": 9,
+   "updated": "2026-10-25"
+  },
+  "https://github.com/RollainKraus/stash-plugins/tree/main/plugins/StashDashboard": {
+   "stars": 9,
+   "updated": "2026-09-05"
+  },
+  "https://github.com/S3L3CT3DLoves/stashPlugins/tree/main/plugins/QuickEdit": {
+   "stars": 14,
+   "updated": "2025-12-09"
+  },
+  "https://github.com/Serechops/Serechops-Stash/tree/main/plugins/stashDBTagImport": {
+   "stars": 102,
+   "updated": "2026-01-01"
+  },
+  "https://github.com/Serechops/Serechops-Stash/tree/main/plugins/stashSimilarScenes": {
+   "stars": 102,
+   "updated": "2025-12-14"
+  },
+  "https://github.com/Serechops/Serechops-Stash/tree/main/themes/Glassy/Glassy%20-%20A%20Window%20to%20Your%20Collection": {
+   "stars": 102,
+   "updated": "2025-10-21"
+  },
+  "https://github.com/Serechops/Serechops-Stash/tree/main/themes/ONYX": {
+   "stars": 102,
+   "updated": "2025-10-28"
+  },
+  "https://github.com/Servbot91/Sakotos-Stash-Repo/tree/main/plugins/Ascension/plugins/Ascension/Release": {
+   "stars": 4,
+   "updated": "2026-10-15"
+  },
+  "https://github.com/Servbot91/Sakotos-Stash-Repo/tree/main/plugins/Deck%20Viewer/plugins/Deck%20Viewer": {
+   "stars": 4,
+   "updated": "2026-10-23"
+  },
+  "https://github.com/Servbot91/Sakotos-Stash-Repo/tree/main/plugins/DiceR/plugins/DiceR": {
+   "stars": 4,
+   "updated": "2026-08-07"
+  },
+  "https://github.com/Servbot91/Sakotos-Stash-Repo/tree/main/plugins/Senpai%20Stash%20Theme/plugins/SenpaiV1": {
+   "stars": 4,
+   "updated": "2026-06-01"
+  },
+  "https://github.com/Servbot91/Sakotos-Stash-Repo/tree/main/plugins/TagImagesFromGalleries/plugins/tagImagesFromGalleries": {
+   "stars": 4,
+   "updated": "2026-06-01"
+  },
+  "https://github.com/StickyStash/Sticky": {
+   "stars": 2,
+   "updated": "2026-11-02"
+  },
+  "https://github.com/Tweeticoats/stash-vr-companion": {
+   "stars": 55,
+   "updated": "2025-09-04"
+  },
+  "https://github.com/UncertainMongoose/dracula-for-stash/tree/main/themes/dracula": {
+   "stars": 3,
+   "updated": "2025-10-27"
+  },
+  "https://github.com/Valkyr-JS/stash-plugins/tree/main/plugins/StashMergers": {
+   "stars": 10,
+   "updated": "2025-12-04"
+  },
+  "https://github.com/Valkyr-JS/stash-plugins/tree/main/plugins/StashReels": {
+   "stars": 10,
+   "updated": "2026-02-17"
+  },
+  "https://github.com/Valkyr-JS/stash-plugins/tree/main/plugins/ValkyrSceneCards": {
+   "stars": 10,
+   "updated": "2025-12-04"
+  },
+  "https://github.com/Valkyr-JS/stash-plugins/tree/main/plugins/valkyr-ui": {
+   "stars": 10,
+   "updated": "2026-03-31"
+  },
+  "https://github.com/Voidimproper/stash-plugins/tree/main/plugins/GalleryLinker": {
+   "stars": 1,
+   "updated": "2025-10-18"
+  },
+  "https://github.com/anonym88312/stash-pmv-plugins/tree/main/plugins/mediaStorm": {
+   "stars": 15,
+   "updated": "2026-12-23"
+  },
+  "https://github.com/anonym88312/stash-pmv-plugins/tree/main/plugins/pmvGenerator": {
+   "stars": 15,
+   "updated": "2026-12-23"
+  },
+  "https://github.com/anonym88312/stash-pmv-plugins/tree/main/plugins/redtok": {
+   "stars": 15,
+   "updated": "2026-12-23"
+  },
+  "https://github.com/anonym88312/stash-pmv-plugins/tree/main/plugins/stashui": {
+   "stars": 15,
+   "updated": "2026-12-23"
+  },
+  "https://github.com/bprpisync/stash/tree/main/plugins/stash-ppics": {
+   "stars": 0,
+   "updated": "2026-10-09"
+  },
+  "https://github.com/carrotwaxr/peek-stash-browser": {
+   "stars": 47,
+   "updated": "2026-12-23"
+  },
+  "https://github.com/carrotwaxr/stash-plugins/tree/main/plugins/mcMetadata": {
+   "stars": 36,
+   "updated": "2026-12-04"
+  },
+  "https://github.com/carrotwaxr/stash-plugins/tree/main/plugins/performerImageSearch": {
+   "stars": 36,
+   "updated": "2026-11-20"
+  },
+  "https://github.com/carrotwaxr/stash-plugins/tree/main/plugins/tagManager": {
+   "stars": 36,
+   "updated": "2026-11-19"
+  },
+  "https://github.com/carrotwaxr/stash-sense": {
+   "stars": 12,
+   "updated": "2026-12-23"
+  },
+  "https://github.com/codddarrr/stashapp-plugins-repo/tree/main/plugins/card-eye-candy": {
+   "stars": 14,
+   "updated": "2025-10-26"
+  },
+  "https://github.com/codddarrr/stashapp-plugins-repo/tree/main/plugins/floating-scene-player": {
+   "stars": 14,
+   "updated": "2025-10-26"
+  },
+  "https://github.com/codddarrr/stashapp-plugins-repo/tree/main/plugins/stream-queue": {
+   "stars": 14,
+   "updated": "2025-11-10"
+  },
+  "https://github.com/damontecres/StashAppAndroidTV": {
+   "stars": 309,
+   "updated": "2026-11-30"
+  },
+  "https://github.com/dirtyground3/dirty-plugins/tree/main/plugins/DirtyMultiscreen": {
+   "stars": 0,
+   "updated": "2026-12-23"
+  },
+  "https://github.com/dirtyground3/dirty-plugins/tree/main/plugins/DirtyStats": {
+   "stars": 0,
+   "updated": "2026-12-24"
+  },
+  "https://github.com/dmanitoba/stash_plugins/tree/main/plugins/stats_enhancer": {
+   "stars": 2,
+   "updated": "2025-10-15"
+  },
+  "https://github.com/donlothario/stash_mcp_server": {
+   "stars": 21,
+   "updated": "2026-10-09"
+  },
+  "https://github.com/dopeniko/stash-scripts/tree/main/plugins/themeDope": {
+   "stars": 5,
+   "updated": "2025-12-24"
+  },
+  "https://github.com/dtt-git/stash-battle/tree/main/plugins/stash-battle": {
+   "stars": 6,
+   "updated": "2026-10-28"
+  },
+  "https://github.com/esumaka/stash-plugin-repo/tree/main/plugins/external-player-launcher": {
+   "stars": 0,
+   "updated": "2026-12-25"
+  },
+  "https://github.com/evolite/stashgifs/tree/master/stashgifs": {
+   "stars": 4,
+   "updated": "2026-12-22"
+  },
+  "https://github.com/evolite/stashnet/tree/main/stashnet": {
+   "stars": 3,
+   "updated": "2026-12-22"
+  },
+  "https://github.com/f4bio/stash-plugins/tree/main/plugins/renamerOnUpdate": {
+   "stars": 12,
+   "updated": "2026-04-26"
+  },
+  "https://github.com/feederbox826/plugins/tree/main/plugins/overlay-info": {
+   "stars": 41,
+   "updated": "2026-04-19"
+  },
+  "https://github.com/feederbox826/plugins/tree/main/plugins/performer-age": {
+   "stars": 41,
+   "updated": "2025-08-22"
+  },
+  "https://github.com/feederbox826/plugins/tree/main/plugins/rebrand": {
+   "stars": 41,
+   "updated": "2026-03-31"
+  },
+  "https://github.com/feederbox826/plugins/tree/main/plugins/skip-intro": {
+   "stars": 41,
+   "updated": "2026-03-30"
+  },
+  "https://github.com/feederbox826/plugins/tree/main/plugins/tag-import": {
+   "stars": 41,
+   "updated": "2026-04-24"
+  },
+  "https://github.com/feederbox826/plugins/tree/main/plugins/tag-video": {
+   "stars": 41,
+   "updated": "2026-04-19"
+  },
+  "https://github.com/feederbox826/stash-s6": {
+   "stars": 111,
+   "updated": "2026-11-20"
+  },
+  "https://github.com/feldorn/Stash-Jellyfin-Proxy": {
+   "stars": 39,
+   "updated": "2026-12-25"
+  },
+  "https://github.com/fishnetfetish/stash-plugins/tree/main/plugins/markerClipper": {
+   "stars": 1,
+   "updated": "2026-08-10"
+  },
+  "https://github.com/gomeng-dev/stash-player-android": {
+   "stars": 54,
+   "updated": "2026-12-27"
+  },
+  "https://github.com/gomeng-dev/stash-recommendation-server/tree/main/plugins/StashHybridRecommendations": {
+   "stars": 0,
+   "updated": "2026-05-08"
+  },
+  "https://github.com/goodtimes2/SMASH/tree/main/plugins/smash": {
+   "stars": 2,
+   "updated": "2026-12-27"
+  },
+  "https://github.com/gq1869/stashapp-xenith": {
+   "stars": 0,
+   "updated": "2026-10-09"
+  },
+  "https://github.com/hippochapel/hippo-stash-plugins/tree/main/plugins/SpriteTab": {
+   "stars": 1,
+   "updated": "2026-08-14"
+  },
+  "https://github.com/hippochapel/hippo-stash-plugins/tree/main/plugins/TVGuide": {
+   "stars": 1,
+   "updated": "2026-10-03"
+  },
+  "https://github.com/hippochapel/hippo-stash-plugins/tree/main/plugins/TheaterMode": {
+   "stars": 1,
+   "updated": "2026-03-01"
+  },
+  "https://github.com/hisoka343/stashapp-subtitle-plugin-support/tree/main/plugins": {
+   "stars": 0,
+   "updated": "2026-06-05"
+  },
+  "https://github.com/jojo-topo/stash-plugins/tree/master/sceneTagger": {
+   "stars": 1,
+   "updated": "2026-11-20"
+  },
+  "https://github.com/k6cc/stash-jav-tools/tree/main/peekaboo": {
+   "stars": 7,
+   "updated": "2026-11-29"
+  },
+  "https://github.com/k6cc/stash-jav-tools/tree/main/sceneTranslate": {
+   "stars": 7,
+   "updated": "2026-12-07"
+  },
+  "https://github.com/k6cc/stash-jav-tools/tree/main/studioTools": {
+   "stars": 7,
+   "updated": "2026-10-27"
+  },
+  "https://github.com/kmarsh2311/my-stash-plugins": {
+   "stars": 2,
+   "updated": "2026-11-29"
+  },
+  "https://github.com/kmarsh2311/watchtower": {
+   "stars": 3,
+   "updated": "2026-11-29"
+  },
+  "https://github.com/lowgrade12/hot-or-not/tree/main/plugins/hotornot": {
+   "stars": 5,
+   "updated": "2026-03-06"
+  },
+  "https://github.com/lucasnegrao/stashapp-plugin-dupefinder-revamp": {
+   "stars": 1,
+   "updated": "2026-09-29"
+  },
+  "https://github.com/max-dev42/stash-performer-network/tree/main/plugin": {
+   "stars": 1,
+   "updated": "2026-10-10"
+  },
+  "https://github.com/mrx-31415/stash-auto-seek/tree/main/auto-seek": {
+   "stars": 0,
+   "updated": "2026-12-27"
+  },
+  "https://github.com/mrx-31415/stash-curator/tree/main/plugin": {
+   "stars": 5,
+   "updated": "2026-12-25"
+  },
+  "https://github.com/o-fl0w/stash-vr": {
+   "stars": 150,
+   "updated": "2026-08-21"
+  },
+  "https://github.com/ordureconnoisseur/binge": {
+   "stars": 6,
+   "updated": "2026-12-09"
+  },
+  "https://github.com/ordureconnoisseur/plugins/tree/main/plugins/advancedRating": {
+   "stars": 0,
+   "updated": "2026-12-08"
+  },
+  "https://github.com/ordureconnoisseur/plugins/tree/main/plugins/multiView": {
+   "stars": 0,
+   "updated": "2026-12-12"
+  },
+  "https://github.com/ordureconnoisseur/stash-refract": {
+   "stars": 5,
+   "updated": "2026-12-27"
+  },
+  "https://github.com/pineapplestorm/climax": {
+   "stars": 7,
+   "updated": "2026-10-24"
+  },
+  "https://github.com/pineapplestorm/pineapplestorm-stash-plugins/tree/main/plugins/climax-bridge": {
+   "stars": 0,
+   "updated": "2026-10-24"
+  },
+  "https://github.com/ravenddddd/mangaTools": {
+   "stars": 0,
+   "updated": "2026-12-25"
+  },
+  "https://github.com/rchrdcho/StashPlugins/tree/master/plugins/ScrapeLens": {
+   "stars": 0,
+   "updated": "2026-11-07"
+  },
+  "https://github.com/sanjiswe/plugins/tree/main/plugins/ocheevs": {
+   "stars": 4,
+   "updated": "2026-10-19"
+  },
+  "https://github.com/sanjiswe/plugins/tree/main/plugins/ostats": {
+   "stars": 4,
+   "updated": "2026-12-17"
+  },
+  "https://github.com/sashapp/sash": {
+   "stars": 18,
+   "updated": "2026-02-06"
+  },
+  "https://github.com/secondfolder/stash-tv": {
+   "stars": 19,
+   "updated": "2026-12-21"
+  },
+  "https://github.com/shinekokunoichi/stash-plugins/tree/main/plugins/Extra/Multiple-Performer-Images": {
+   "stars": 4,
+   "updated": "2026-06-22"
+  },
+  "https://github.com/spaceyuck/stash-plugins/tree/master/plugins/FastTagger": {
+   "stars": 2,
+   "updated": "2026-12-03"
+  },
+  "https://github.com/stash-of-awesomeness/stash-plugins/tree/main/plugins/rename-file-on-update": {
+   "stars": 2,
+   "updated": "2025-11-03"
+  },
+  "https://github.com/stashapp/CommunityScripts/blob/main/plugins/DupFileManager": {
+   "stars": 301,
+   "updated": "2026-10-15"
+  },
+  "https://github.com/stashapp/CommunityScripts/blob/main/plugins/FileMonitor": {
+   "stars": 301,
+   "updated": "2026-10-15"
+  },
+  "https://github.com/stashapp/CommunityScripts/blob/main/plugins/stashdb-performer-gallery": {
+   "stars": 301,
+   "updated": "2026-09-13"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/AHavenVLMConnector": {
+   "stars": 301,
+   "updated": "2026-10-15"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/AIOverhaul": {
+   "stars": 301,
+   "updated": "2026-03-20"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/AdulttimeInteractiveDL": {
+   "stars": 301,
+   "updated": "2026-03-04"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/DateParser": {
+   "stars": 301,
+   "updated": "2026-05-21"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/ExtraPerformerInfo": {
+   "stars": 301,
+   "updated": "2026-04-10"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/FunscriptHaven": {
+   "stars": 301,
+   "updated": "2026-01-05"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/PlexSync": {
+   "stars": 301,
+   "updated": "2025-12-20"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/PythonDepManager": {
+   "stars": 301,
+   "updated": "2025-12-20"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/RenameFile": {
+   "stars": 301,
+   "updated": "2026-10-15"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/SFWSwitch": {
+   "stars": 301,
+   "updated": "2026-05-27"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/SecondaryPerformerImage": {
+   "stars": 301,
+   "updated": "2025-12-20"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/StashRandomButton": {
+   "stars": 301,
+   "updated": "2025-12-29"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/TPDBMarkers": {
+   "stars": 301,
+   "updated": "2026-11-15"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/ThumbPreviews": {
+   "stars": 301,
+   "updated": "2026-08-07"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/VideoBanner": {
+   "stars": 301,
+   "updated": "2025-12-20"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/VideoScrollWheel": {
+   "stars": 301,
+   "updated": "2025-12-20"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/additionalFilesDeleter": {
+   "stars": 301,
+   "updated": "2026-09-02"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/bulkImageScrape": {
+   "stars": 301,
+   "updated": "2026-08-31"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/externalLinksEnhanced": {
+   "stars": 301,
+   "updated": "2025-12-20"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/filenameParser": {
+   "stars": 301,
+   "updated": "2025-12-20"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/hotCards": {
+   "stars": 301,
+   "updated": "2025-12-20"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/imageGalleryNavigation": {
+   "stars": 301,
+   "updated": "2026-01-16"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/markerTagToScene": {
+   "stars": 301,
+   "updated": "2025-12-20"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/mobileWallLayout": {
+   "stars": 301,
+   "updated": "2026-12-04"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/nfoSceneParser": {
+   "stars": 301,
+   "updated": "2025-12-20"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/stash-scheduler": {
+   "stars": 301,
+   "updated": "2026-09-05"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/stashAI": {
+   "stars": 301,
+   "updated": "2026-07-28"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/stashNotifications": {
+   "stars": 301,
+   "updated": "2025-12-20"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/stats": {
+   "stars": 301,
+   "updated": "2025-12-20"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/tagCopyPaste": {
+   "stars": 301,
+   "updated": "2026-02-19"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/tagScenesWithPerfTags": {
+   "stars": 301,
+   "updated": "2026-08-24"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/timestampTrade": {
+   "stars": 301,
+   "updated": "2025-12-20"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/plugins/visage": {
+   "stars": 301,
+   "updated": "2026-11-29"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/themes/Theme-Minimal": {
+   "stars": 301,
+   "updated": "2026-10-15"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/themes/Theme-ModernDark": {
+   "stars": 301,
+   "updated": "2025-12-24"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/themes/Theme-Plex": {
+   "stars": 301,
+   "updated": "2026-10-15"
+  },
+  "https://github.com/stashapp/CommunityScripts/tree/main/themes/Theme-PornHub": {
+   "stars": 301,
+   "updated": "2026-10-15"
+  },
+  "https://github.com/stashplus/stashplus": {
+   "stars": 0,
+   "updated": "2026-12-18"
+  },
+  "https://github.com/stg-annon/StashScripts/tree/main/plugins/performerBodyCalculator": {
+   "stars": 20,
+   "updated": "2026-05-18"
+  },
+  "https://github.com/thefly666/vidvana-releases": {
+   "stars": 2,
+   "updated": "2026-03-26"
+  },
+  "https://github.com/timo95/stash-checker": {
+   "stars": 38,
+   "updated": "2026-12-26"
+  },
+  "https://github.com/trek-e/Stash2Plex": {
+   "stars": 10,
+   "updated": "2026-12-14"
+  },
+  "https://github.com/xtc1337/StashInteractiveTools": {
+   "stars": 28,
+   "updated": "2026-01-21"
+  },
+  "https://github.com/xwanda23x/stash-individual-o/tree/main/plugins/IndividualO": {
+   "stars": 0,
+   "updated": "2026-12-20"
+  },
+  "https://github.com/zzzinsCode/stashapp-plugins/tree/main/plugins/DupeFinder": {
+   "stars": 4,
+   "updated": "2026-03-16"
+  }
+ },
+ "releases": {
+  "https://discourse.stashapp.cc/t/cherry-pick/18889": "2026-11-17",
+  "https://discourse.stashapp.cc/t/flexoki-theme/18469": "2026-12-22",
+  "https://discourse.stashapp.cc/t/funscript-toolkit/16574": "2026-12-22",
+  "https://discourse.stashapp.cc/t/insights/18523": "2026-12-22",
+  "https://discourse.stashapp.cc/t/lockdown/18351": "2026-12-22",
+  "https://discourse.stashapp.cc/t/movies-toolkit/18679": "2026-12-22",
+  "https://discourse.stashapp.cc/t/performers-toolkit/18939": "2026-12-22",
+  "https://discourse.stashapp.cc/t/quick-tools/16573": "2026-12-22",
+  "https://discourse.stashapp.cc/t/role-tagger/10964": "2026-10-25",
+  "https://discourse.stashapp.cc/t/scenes-toolkit/18896": "2026-12-22",
+  "https://discourse.stashapp.cc/t/stash-auto-rater/7212": "2026-10-09",
+  "https://discourse.stashapp.cc/t/stash-unwrapped/17195": "2026-12-22",
+  "https://discourse.stashapp.cc/t/stashdb-sync/8759": "2026-10-09",
+  "https://discourse.stashapp.cc/t/tag-candy/18984": "2026-11-08",
+  "https://discourse.stashapp.cc/t/theme-juicy/18565": "2026-11-04",
+  "https://discourse.stashapp.cc/t/theme-overclock/18934": "2026-11-27"
+ }
+}
